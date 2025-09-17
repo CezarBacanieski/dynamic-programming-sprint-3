@@ -22,19 +22,19 @@ Criar um sistema eficiente que permita:
 
 ## 🔧 Estruturas Implementadas
 
-### 1. **Fila (Queue) - 30 pts**
+### 1. **Fila (Queue)**
 
 - **Propósito**: Registra consumo diário em ordem cronológica (FIFO)
 - **Uso**: Processa consumos na ordem em que foram registrados
 - **Métodos**: `enqueue()`, `dequeue()`, `peek()`, `is_empty()`, `size()`
 
-### 2. **Pilha (Stack) - 30 pts**
+### 2. **Pilha (Stack)**
 
 - **Propósito**: Consultas em ordem inversa - últimos consumos primeiro (LIFO)
 - **Uso**: Visualiza rapidamente os consumos mais recentes
 - **Métodos**: `push()`, `pop()`, `top()`, `is_empty()`, `size()`
 
-### 3. **Estruturas de Busca - 20 pts**
+### 3. **Estruturas de Busca**
 
 #### Busca Sequencial
 
@@ -48,7 +48,7 @@ Criar um sistema eficiente que permita:
 - **Uso**: Localiza insumos por ID específico
 - **Vantagem**: Muito mais rápida em listas grandes ordenadas
 
-### 4. **Algoritmos de Ordenação - 30 pts**
+### 4. **Algoritmos de Ordenação**
 
 #### Merge Sort
 
